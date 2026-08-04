@@ -1,0 +1,10 @@
+## Interface: 120000, 120001, 120005, 120007, 120100
+## Title: |cff0cd29fEllesmereUI|r Cooldown Manager Text Colors
+## Category: |cff0cd29fEllesmere|rUI
+## Group: EllesmereUI
+## Notes: Adds per-bar text colors to Cooldown Manager Tracking Bars.
+## Version: 1.0.0
+## Dependencies: EllesmereUICooldownManager
+## IconTexture: Interface\AddOns\EllesmereUI\media\eg-logo.tga
+
+EllesmereUICooldownManagerTextColors.lua
