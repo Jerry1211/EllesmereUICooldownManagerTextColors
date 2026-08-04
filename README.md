@@ -14,7 +14,7 @@ A small companion addon for **EllesmereUI Cooldown Manager** that adds independe
 ## Requirements
 
 - World of Warcraft Retail
-- [EllesmereUI Cooldown Manager](https://www.curseforge.com/wow/addons/ellesmereui-cooldown-manager)
+- [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui)
 
 The required addon must be installed and enabled for this companion addon to load.
 
